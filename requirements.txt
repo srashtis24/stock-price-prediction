@@ -1,0 +1,7 @@
+Srashti Singh – M.Tech Transportation Engineering, IIT Kanpur
+
+yfinance
+numpy
+pandas
+matplotlib
+scikit-learn
